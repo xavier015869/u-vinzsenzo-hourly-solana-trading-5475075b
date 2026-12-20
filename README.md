@@ -4,7 +4,7 @@
 ![rank](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b/xavier015869/u-vinzsenzo-hourly-solana-trading-5475075b/rank.svg)
 ![reward](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b/xavier015869/u-vinzsenzo-hourly-solana-trading-5475075b/reward.svg)
 
-Entry for the make.fun bounty `u-vinzsenzo-hourly-solana-trading-5475075b`:
+Entry for the make.fun bounty [u-vinzsenzo-hourly-solana-trading-5475075b](https://make.fun/bounty/u-vinzsenzo-hourly-solana-trading-5475075b):
 an automated hourly trading bot that trades $10,000 of paper money across
 seven Solana assets (FARTCOIN, JITOSOL, POPCAT, RAY, SOL, WETH, WIF) on a
 forward 72-bar hourly replay. Highest net PnL wins, and a prize requires
